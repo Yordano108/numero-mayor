@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Comparador de Enteros</title>
+    <link rel="shortcut icon" href="./mayor-que-el-simbolo.png" type="image/x-icon">
+</head>
+
+<body class="bg-gradient-to-b from-black via-blue-950 to-slate-900 flex items-center justify-center min-h-screen">
+
+    <div class="bg-white p-8 rounded-2xl w-full max-w-md">
+        <h2 class="text-2xl font-bold text-blue-800 mb-6 text-center">Comparador de Enteros</h2>
+
+        <div class="space-y-4">
+            <div>
+                <label class="block text-sm text-slate-600 font-medium">Primer Número</label>
+                <input type="number" id="num1" class="w-full mt-1 p-3 border text-slate-600 border-gray-300 rounded-lg "
+                    placeholder="Ej: 10">
+            </div>
+
+            <div>
+                <label class="block text-sm  text-slate-600 font-medium">Segundo Número</label>
+                <input type="number" id="num2" class="w-full mt-1 p-3 border text-slate-600 border-gray-300 rounded-lg"
+                    placeholder="Ej: 25">
+            </div>
+
+            <button onclick="comparar()"
+                class="w-full bg-blue-800 hover:bg-blue-900 text-white font-bold py-3 rounded-lg transition-colors">
+                ¿Cuál es el mayor?
+            </button>
+        </div>
+
+        <p id="resultado" class="mt-6 p-4 rounded-lg  text-blue-800 font-semibold text-center">
+        </p>
+    </div>
+</body>
+
+<script src="./app.js"></script>
+
+</html>
